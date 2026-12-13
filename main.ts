@@ -2,14 +2,14 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 // One Line to Your Boss You'd Never Send — make.fun micro entry.
-// One mechanism only: the 2:07am "quick tweak?" that became the boss's
-// final_v7_REAL by 9:04, with the credit claimed in front of Marta.
-// The twist lands last and costs Dave: his "team" was asleep.
+// One mechanism only: Dave ordered the 214-page deck printed for the
+// 9:00 board, read slide 3 off his phone, then blamed the blank last
+// page — the appendix he himself deleted at 8:47. Twist lands last.
 
 const SETUP =
-  "At 2:07am your 'quick tweak?' had me rebuilding slide 9; by 9:04 you'd renamed it final_v7_REAL and told Marta 'my team did this'";
+  "You made me print the 214-page deck for the 9:00 board, then read slide 3 off your phone and asked why page 214 was blank";
 
-const PUNCH = " — Dave, your team was asleep and still did it.";
+const PUNCH = " — Dave, it was the appendix you deleted at 8:47.";
 
 function buildLine(): string {
   return SETUP + PUNCH;
